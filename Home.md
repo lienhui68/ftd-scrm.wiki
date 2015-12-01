@@ -1,5 +1,3 @@
-Welcome to the ftd-scrm wiki!
-
 Ftd-SCRM旨在一站式解决移动互联网环境下的客户关系管理问题的解决方案。 
 
 # 传统的CRM缺点
